@@ -1,0 +1,12 @@
+# Build-Ergebnisse
+build/
+out/
+.gradle/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Betriebssystem
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+application {
+    mainClass = 'Main'
+}
+
+// Quelltexte immer als UTF-8 lesen (wichtig für Umlaute unter Windows)
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+// Damit die Eingabe auch bei "gradlew run" im Terminal funktioniert
+run {
+    standardInput = System.in
+}
