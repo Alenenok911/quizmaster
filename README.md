@@ -21,3 +21,5 @@ Die offenen Aufgaben stehen in [ISSUES.md](ISSUES.md).
 ## Über dieses Projekt 
 
 Quizmaster ist eine Java-Anwendung, mit der Benutzer Quizfragen beantworten und ihr Wissen testen können.
+
+Am Ende des Quiz wird die erreichte Punktzahl angezeigt.
